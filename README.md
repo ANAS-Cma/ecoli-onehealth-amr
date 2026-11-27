@@ -7,6 +7,7 @@ A comparative bioinformatics analysis of antimicrobial resistance (AMR) genotype
 ## Key Findings
 * **Shared baseline / intrinsic & efflux genes:** High prevalence across both cohorts for core features such as *acrF*, *blaEC*, and *mdtM*, reflecting baseline *E. coli* biology and efflux/intrinsic traits present outside clinical settings.
 * **Hospital-enriched acquired resistance genes:** Markedly higher prevalence in hospital isolates for genes such as *blaTEM-1*, *sul1*, *sul2*, and *aph* variants, consistent with clinical antibiotic selection pressure and mobile resistance elements.
+* 
  Methodology & Data Cleaning
 1. **Cohort assembly:** Compared 500 hospital-associated isolates against 500 nature-derived isolates (1,000 total) from NCBI Pathogen Detection.
 2. **Genotype parsing & deduplication:** Split multi-gene strings (semicolon/comma-delimited), normalized genotype calls, and deduplicated per isolate so a gene appearing multiple times in a single isolate is counted once per isolate.
