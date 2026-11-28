@@ -1,4 +1,5 @@
 # ecoli-onehealth-amr
+[![DOI](https://zenodo.org/badge/github/1475006763.svg)](https://doi.org/10.5281/zenodo.24626396)
 Comparative analysis of E. coli antimicrobial resistance (AMR) genotypes in hospital vs. nature isolates (n=500 each) from a One Health perspective using NCBI Pathogen Detection data.
 # Comparative *E. coli* AMR Genotypes: Hospital vs. Nature (One Health)
 
