@@ -5,10 +5,9 @@ Comparative analysis of E. coli antimicrobial resistance (AMR) genotypes in hosp
 A comparative bioinformatics analysis of antimicrobial resistance (AMR) genotypes in **hospital-associated** ($n = 500$) and **nature-derived** ($n = 500$) *Escherichia coli* isolates using **NCBI Pathogen Detection** data, framed around **One Health** surveillance across clinical and environmental settings.
 
 ## Key Findings
-* **Shared baseline / intrinsic & efflux genes:** High prevalence across both cohorts for core features such as *acrF*, *blaEC*, and *mdtM*, reflecting baseline *E. coli* biology and efflux/intrinsic traits present outside clinical settings.
-* **Hospital-enriched acquired resistance genes:** Markedly higher prevalence in hospital isolates for genes such as *blaTEM-1*, *sul1*, *sul2*, and *aph* variants, consistent with clinical antibiotic selection pressure and mobile resistance elements.
- 
- Methodology & Data Cleaning
+* **Shared baseline / intrinsic & efflux genes:** High prevalence across both cohorts for core features such as *acrF* (~98% Hospital, ~95% Nature), *blaEC* (~86% Hospital, ~100% Nature), and *mdtM* (~70% Hospital, ~94% Nature), reflecting baseline *E. coli* efflux and chromosomal traits.
+* **Cohort-specific acquired resistance patterns:** *blaTEM-1* was more prevalent in the Hospital cohort (28.4% vs. ~21%), whereas *sul1*, *sul2*, *aph(3'')-Ib*, *aph(6)-Id*, and *tet(A)* appeared at comparable or higher frequencies in the Nature cohort—likely reflecting environmental/agricultural selection pressure and geographic clustering in the top 500 NCBI records (e.g., clinical isolates from Denmark vs. environmental isolates from the US).
+## Methodology & Data Cleaning
 1. **Cohort assembly:** Compared 500 hospital-associated isolates against 500 nature-derived isolates (1,000 total) from NCBI Pathogen Detection.
 2. **Genotype parsing & deduplication:** Split multi-gene strings (semicolon/comma-delimited), normalized genotype calls, and deduplicated per isolate so a gene appearing multiple times in a single isolate is counted once per isolate.
 3. **Prevalence calculation:** Computed per-isolate gene prevalence as percentages out of n = 500 for each cohort and generated a side-by-side comparison chart.
